@@ -1,0 +1,17 @@
+# Ignore the raw manuscript text file
+*.txt
+
+# Ignore your custom script containing private names
+text2epub_custom.py
+
+# Ignore the actual compiled e-books
+*.epub
+
+# Ignore your private local images folder
+images/
+
+# Ignore Python cache and system files
+__pycache__/
+.DS_Store
+Thumbs.db
+.idea
